@@ -452,3 +452,7 @@ body.modal-open { overflow: hidden; }
 .deal .btn.light:hover { background: transparent; color: var(--ink); }
 .tiers.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 @media (max-width: 640px) { .tiers.two { grid-template-columns: minmax(0, 1fr); } }
+.pn-checks { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.pn-checks li { position: relative; padding-left: 28px; }
+.pn-checks li::before { content: "\2713"; position: absolute; left: 0; top: 0; font-weight: 700; }
+.pn-box .pn-link { color: var(--ink); }
