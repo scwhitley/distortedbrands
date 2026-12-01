@@ -31,7 +31,7 @@
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span><b class="sr">Menu</b></button>
     <nav id="menu" aria-label="Main">
       <ul><li><a href="/games/" style="--c:#FF4FA3" aria-current="page">Games</a></li><li><a href="/web/" style="--c:#3FD3E0">Web</a></li><li><a href="/mr-distort/" style="--c:#E2672A">Mr. Distort</a></li><li><a href="/bass/" style="--c:#B9A7F2">Bass</a></li><li><a href="/pours/" style="--c:#E8B84A">Pours</a></li></ul>
-      <button class="btn" type="button" data-open="updates">Join the playtest</button>
+      <button class="btn" type="button" data-open="updates">Playtest full</button>
     </nav>
   </div>
 </header>
@@ -61,7 +61,7 @@
       <p class="mono pn-label">Playtest call</p>
       <h2>The playtest starts this week.</h2>
       <p>There are 20 spots, first come, first served. Sign up and I'll email you a playtest build plus a short feedback form. Once 20 people are in, the list closes.</p>
-      <button class="btn light" type="button" data-open="updates">Grab a playtest spot</button>
+      <button class="btn light" type="button" data-open="updates">Playtest full</button>
     </section>
 
     <section class="pn-sec">
@@ -103,11 +103,16 @@
 <dialog class="modal" id="updates" aria-labelledby="updates-title" style="--c:#FF4FA3;--deep:#B8236F">
   <div class="modal-head">
     <img src="/assets/icons/distorted-games-icon-controller-black.svg" alt="" width="40" height="40">
-    <div><span class="mono">Distorted Games · Playtest</span><h2 id="updates-title">Play it first.</h2></div>
+    <div><span class="mono">Distorted Games · Playtest</span><h2 id="updates-title">Playtest full.</h2></div>
     <button class="modal-x" type="button" data-close aria-label="Close">×</button>
   </div>
   <div class="modal-body">
-    <form name="games-playtest" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="bot-field" class="mform">
+    <!-- Sign-ups closed 2026-11-30 (20/20). Form kept hidden so Netlify keeps detecting it. -->
+    <div class="closed" style="display:grid;gap:20px">
+      <p class="intro" style="margin:0">All 20 Cozy Hacker playtest spots are taken. Thank you to everyone who signed up! Sign-ups are closed for now. Watch Patch Notes for the next playtest and the release date.</p>
+      <div class="row"><a class="btn light" href="/games/patch-notes/">Read Patch Notes</a></div>
+    </div>
+    <form hidden name="games-playtest" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="bot-field" class="mform">
       <input type="hidden" name="form-name" value="games-playtest">
       <input type="hidden" name="subject" value="New Distorted Games playtest signup">
       <p class="hp"><label>Leave this empty <input name="bot-field"></label></p>
