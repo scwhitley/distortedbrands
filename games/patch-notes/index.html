@@ -32,7 +32,7 @@
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span><b class="sr">Menu</b></button>
     <nav id="menu" aria-label="Main">
       <ul><li><a href="/games/" style="--c:#FF4FA3" aria-current="page">Games</a></li><li><a href="/web/" style="--c:#3FD3E0">Web</a></li><li><a href="/mr-distort/" style="--c:#E2672A">Mr. Distort</a></li><li><a href="/bass/" style="--c:#B9A7F2">Bass</a></li><li><a href="/pours/" style="--c:#E8B84A">Pours</a></li></ul>
-      <button class="btn" type="button" data-open="updates">Playtest full</button>
+      <button class="btn" type="button" data-open="updates">Sign-ups closed</button>
     </nav>
   </div>
 </header>
@@ -61,20 +61,20 @@
 <section class="cta" style="--c:#FF4FA3">
   <div class="wrap">
     <h2>Want to play it early?</h2>
-    <div><p>The Cozy Hacker playtest is full. All 20 spots are taken. Thanks for signing up!</p><button class="btn " type="button" data-open="updates">Playtest full</button></div>
+    <div><p>Sign-ups for the Cozy Hacker playtest are closed. Thanks to everyone who signed up!</p><button class="btn " type="button" data-open="updates">Sign-ups closed</button></div>
   </div>
 </section>
 </main>
 <dialog class="modal" id="updates" aria-labelledby="updates-title" style="--c:#FF4FA3;--deep:#B8236F">
   <div class="modal-head">
     <img src="/assets/icons/distorted-games-icon-controller-black.svg" alt="" width="40" height="40">
-    <div><span class="mono">Distorted Games · Playtest</span><h2 id="updates-title">Playtest full.</h2></div>
+    <div><span class="mono">Distorted Games · Playtest</span><h2 id="updates-title">Sign-ups closed.</h2></div>
     <button class="modal-x" type="button" data-close aria-label="Close">×</button>
   </div>
   <div class="modal-body">
     <!-- Sign-ups closed 2026-11-30 (20/20). Form kept hidden so Netlify keeps detecting it. -->
     <div class="closed" style="display:grid;gap:20px">
-      <p class="intro" style="margin:0">All 20 Cozy Hacker playtest spots are taken. Thank you to everyone who signed up! Sign-ups are closed for now. Watch Patch Notes for the next playtest and the release date.</p>
+      <p class="intro" style="margin:0">Sign-ups for the Cozy Hacker playtest are closed, and testers are playing now. Thank you to everyone who signed up! Watch Patch Notes for the next playtest and the release date.</p>
       <div class="row"><a class="btn light" href="/games/patch-notes/">Read Patch Notes</a></div>
     </div>
     <form hidden name="games-playtest" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="bot-field" class="mform">
