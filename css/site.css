@@ -506,3 +506,5 @@ body.modal-open { overflow: hidden; }
 .md-aff:hover { outline: 2px solid var(--c); outline-offset: -2px; }
 @media (max-width: 860px) { .md-progs { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 480px) { .md-slot { grid-template-columns: 72px 1fr; padding: 16px; gap: 14px; } }
+.plat-ico { width: 32px; height: 32px; fill: var(--pc, var(--bone)); margin-bottom: 8px; }
+.plats a:hover .plat-ico { fill: var(--ink); }
