@@ -508,3 +508,9 @@ body.modal-open { overflow: hidden; }
 @media (max-width: 480px) { .md-slot { grid-template-columns: 72px 1fr; padding: 16px; gap: 14px; } }
 .plat-ico { width: 32px; height: 32px; fill: var(--pc, var(--bone)); margin-bottom: 8px; }
 .plats a:hover .plat-ico { fill: var(--ink); }
+.plats.plat-btns { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; background: none; border: 0; }
+.plat-btns a { display: flex; align-items: center; justify-content: center; gap: 14px; padding: 22px 20px; border: 1px solid var(--graphite); }
+.plat-btns a .mono { color: var(--bone); font-size: 14px; }
+.plat-btns .plat-ico { margin: 0; }
+.plat-btns i { display: none; }
+@media (max-width: 640px) { .plats.plat-btns { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .plat-btns a { padding: 18px 12px; gap: 10px; } }
