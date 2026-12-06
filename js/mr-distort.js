@@ -59,3 +59,36 @@
       setLive('Watch on Twitch', false);
     });
 })();
+
+// Live stat counts: YouTube from the Data API (same browser key), Twitch from a Netlify function.
+(function () {
+  function fmt(n) {
+    if (n >= 1e6) return (n / 1e6).toFixed(1).replace(/\.0$/, '') + 'M';
+    if (n >= 1e4) return (n / 1e3).toFixed(1).replace(/\.0$/, '') + 'K';
+    return n.toLocaleString('en-US');
+  }
+  function put(key, n) {
+    var el = document.querySelector('[data-live="' + key + '"]');
+    if (!el || typeof n !== 'number' || isNaN(n)) return;
+    el.textContent = fmt(n);
+    var tag = el.parentNode.querySelector('.md-livetag') || el.closest('.md-stat').querySelector('.md-livetag');
+    if (tag) tag.hidden = false;
+  }
+  if (!document.querySelector('[data-live]')) return;
+
+  var YT_KEY = 'AIzaSyBYIwQDOhLOtyh5pYWbLRVbUdssHW0Pfck';
+  fetch('https://www.googleapis.com/youtube/v3/channels?part=statistics&forHandle=%40Mr_Distort&key=' + YT_KEY)
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (d) {
+      var st = d.items && d.items[0] && d.items[0].statistics;
+      if (!st) return;
+      if (!st.hiddenSubscriberCount) put('youtube-subs', Number(st.subscriberCount));
+      put('youtube-views', Number(st.viewCount));
+    })
+    .catch(function () {});
+
+  fetch('/.netlify/functions/twitch-followers')
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (d) { put('twitch-followers', d.followers); })
+    .catch(function () {});
+})();
