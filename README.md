@@ -11,6 +11,7 @@ Plain HTML, CSS and JavaScript. No framework and no build step, so any page can 
 | `/` | `index.html` |
 | `/games/` | `games/index.html` |
 | `/web/` | `web/index.html` |
+| `/web/terms/` | `web/terms/index.html` (Distorted Web terms & conditions, linked in every footer) |
 | `/mr-distort/` | `mr-distort/index.html` |
 | `/bass/` | `bass/index.html` |
 | `/pours/` | `pours/index.html` |
