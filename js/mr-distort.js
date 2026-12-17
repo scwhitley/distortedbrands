@@ -16,7 +16,7 @@
   }
   function setLive(text, on) {
     if (!live) return;
-    live.querySelector('span').textContent = text;
+    var sp = live.querySelector('span'); sp.textContent = text; sp.classList.remove('skel-text');
     live.classList.toggle('on', !!on);
   }
 

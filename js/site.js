@@ -75,15 +75,26 @@ document.querySelectorAll('form.mform').forEach(function (form) {
     status.classList.remove('err');
     status.textContent = 'Sending...';
     button.disabled = true;
+    button.classList.remove('is-done');
+    button.classList.add('is-sending');
     var data = new URLSearchParams(new FormData(form)).toString();
     fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: data })
       .then(function (r) {
         if (!r.ok) throw new Error(r.status);
-        form.hidden = true;
-        form.reset();
-        form.parentElement.querySelector('.done').hidden = false;
+        status.textContent = '';
+        button.classList.remove('is-sending');
+        button.classList.add('is-done');
+        // Let the button finish its progress bar and check mark before showing the thank-you.
+        var wait = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 650;
+        return new Promise(function (res) { setTimeout(res, wait); }).then(function () {
+          form.hidden = true;
+          form.reset();
+          button.classList.remove('is-done');
+          form.parentElement.querySelector('.done').hidden = false;
+        });
       })
       .catch(function () {
+        button.classList.remove('is-sending');
         status.classList.add('err');
         status.textContent = 'That didn\'t send. Please try again, or email hello@distortedbrands.com.';
       })

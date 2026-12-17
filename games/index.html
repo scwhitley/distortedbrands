@@ -42,11 +42,11 @@
   <div class="wrap">
     <div class="bhero-copy">
       <img class="bhero-logo" src="/assets/logos/distorted-games-horizontal-black.svg" alt="Distorted Games" height="30">
-      <h1>Press start. Get distorted.</h1>
+      <h1 data-fx="gravity">Press start. Get distorted.</h1>
       <p>Distorted Games is an independent studio making games that push back. Our first game, Cozy Hacker, is in its playtest now. Root Access: Granted, a story-driven hacking game, is in production, and our first 3D game, Forty-Three: Subject C, is underway in Unreal Engine 5.</p>
       <div class="row"><button class="btn " type="button" data-open="updates">Sign-ups closed</button><a class="btn ghost-ink" href="/games/patch-notes/">Read December Patch Notes</a></div>
     </div>
-    <div class="tiles" aria-hidden="true"><div><img src="/assets/icons/distorted-games-icon-controller-color-on-dark.svg" alt="" width="64" height="64"></div><div><img src="/assets/icons/distorted-games-icon-pixel-heart-color-on-dark.svg" alt="" width="64" height="64"></div><div><img src="/assets/icons/distorted-games-icon-trophy-color-on-dark.svg" alt="" width="64" height="64"></div><div><img src="/assets/icons/distorted-games-icon-dice-color-on-dark.svg" alt="" width="64" height="64"></div><div><img src="/assets/icons/distorted-games-icon-skull-color-on-dark.svg" alt="" width="64" height="64"></div><div><img src="/assets/icons/distorted-games-icon-gem-color-on-dark.svg" alt="" width="64" height="64"></div></div>
+    <div class="tiles" aria-hidden="true"><canvas class="fx-canvas" data-fx-review="dither" data-src="/assets/logos/distorted-games-mark-color-on-dark.svg" hidden></canvas><div><img src="/assets/icons/distorted-games-icon-controller-color-on-dark.svg" alt="" width="64" height="64"></div><div><img src="/assets/icons/distorted-games-icon-pixel-heart-color-on-dark.svg" alt="" width="64" height="64"></div><div><img src="/assets/icons/distorted-games-icon-trophy-color-on-dark.svg" alt="" width="64" height="64"></div><div><img src="/assets/icons/distorted-games-icon-dice-color-on-dark.svg" alt="" width="64" height="64"></div><div><img src="/assets/icons/distorted-games-icon-skull-color-on-dark.svg" alt="" width="64" height="64"></div><div><img src="/assets/icons/distorted-games-icon-gem-color-on-dark.svg" alt="" width="64" height="64"></div></div>
   </div>
 </section><section class="block">
   <div class="wrap"><h2 class="t">What we make.</h2><div class="cards" style="--c:#FF4FA3"><div><img src="/assets/icons/distorted-games-icon-controller-color-on-dark.svg" alt="" width="52" height="52"><h3>Games that fight back</h3><p>Tight controls, unfair-feeling levels that are actually fair, and a sense of humor about it.</p></div><div><img src="/assets/icons/distorted-games-icon-pixel-heart-color-on-dark.svg" alt="" width="52" height="52"><h3>Made small, on purpose</h3><p>A one-person studio, so every detail gets attention.</p></div><div><img src="/assets/icons/distorted-games-icon-trophy-color-on-dark.svg" alt="" width="52" height="52"><h3>Built for streams</h3><p>Designed to be fun to watch as well as to play, with moments that make chat lose it.</p></div><div><img src="/assets/icons/distorted-games-icon-dice-color-on-dark.svg" alt="" width="52" height="52"><h3>Playtested in public</h3><p>Early builds go to playtesters and the stream community first.</p></div></div></div>
@@ -94,5 +94,6 @@
   </div>
 </footer>
 <script src="/js/site.js"></script>
+<script src="/js/fx.js"></script>
 </body>
 </html>
